@@ -1,0 +1,37 @@
+*This project has been created as part of the 42 curriculum by <your_login>.*
+
+# Cpp01
+
+## Description
+
+**Cpp01** is part of the C++ modules at 42 and focuses on introducing core C++ concepts beyond the basics.  
+The goal of this project is to understand **memory allocation**, **references**, **pointers**,
+**class initialization**, and the differences between **stack and heap** allocation.
+
+Through several small exercises, this module helps build a solid foundation for writing safe and idiomatic
+C++ code, preparing students for more advanced object-oriented programming concepts used in later modules.
+
+## Instructions
+
+### Compilation
+
+Each exercise is contained in its own directory and can be compiled independently.
+
+To compile an exercise:
+
+```bash
+make
+
+| Feature           | Stack                           | Heap                            |
+| ----------------- | ------------------------------- | ------------------------------- |
+| **Allocation**    | Automatic                       | Manual (`new`, `delete`)        |
+| **Deallocation**  | Automatic (scope-based)         | Manual (programmer-managed)     |
+| **Lifetime**      | Ends when the scope is exited   | Persists until explicitly freed |
+| **Speed**         | Very fast                       | Slower than stack               |
+| **Size Limit**    | Limited                         | Much larger                     |
+| **Management**    | Managed by the compiler         | Managed by the programmer       |
+| **Typical Usage** | Local variables, function calls | Dynamic objects, large data     |
+| **Risk**          | Stack overflow (deep recursion) | Memory leaks, dangling pointers |
+| **Access**        | Direct and predictable          | Indirect via pointers           |
+| **Example**       | `int x;`                        | `int* x = new int;`             |
+```

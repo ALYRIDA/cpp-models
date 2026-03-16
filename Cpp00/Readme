@@ -1,0 +1,40 @@
+*This project has been created as part of the aareslan curriculum by aareslan.*
+
+# CPP Module 00
+
+## Description
+
+CPP Module 00 is the first module of the C++ curriculum at aareslan.  
+The goal of this project is to introduce the C++ programming language and the fundamental concepts of Object-Oriented Programming (OOP), while helping students transition from C to C++.
+
+This module covers:
+- Basic C++ syntax and structure
+- Differences between C and C++
+- Namespaces
+- Classes and objects
+- Member functions
+- Constructors and destructors
+- Static class members
+- Getter and setter methods
+- Input and output using `iostream`
+- `const` correctness
+- Compilation using Makefiles
+
+This project serves as the foundation for all subsequent C++ modules.
+
+## Instructions
+
+### System Requirements
+
+- Compiler: `c++` or `clang++` supporting **C++98**
+- Build tool: `make`
+
+### Compilation
+
+Each exercise is contained in its own directory and includes a dedicated `Makefile`.
+
+To compile an exercise:
+```bash
+cd ex00   # or ex01, ex02
+make
+
